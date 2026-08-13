@@ -2,6 +2,8 @@
 
 A single-screen landing page for an independent AI research lab. The hero is a live WebGL ASCII field that resolves into the Applied Analysis wordmark; the only interface element is the email capture control.
 
+Live at <https://williethewhale.github.io/AA/>.
+
 ## Run locally
 
 ```bash
@@ -17,6 +19,8 @@ Open <http://127.0.0.1:4173/>.
 npm run build
 npm run preview -- --port 4174
 ```
+
+Pushes to `main` are built and deployed to GitHub Pages automatically.
 
 ## Design and implementation
 
